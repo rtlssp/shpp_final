@@ -1,0 +1,15 @@
+C:\Users\gulden\RiderProjects\shpp_final\shpp_final\bin\Debug\net8.0\shpp_final.exe
+C:\Users\gulden\RiderProjects\shpp_final\shpp_final\bin\Debug\net8.0\shpp_final.deps.json
+C:\Users\gulden\RiderProjects\shpp_final\shpp_final\bin\Debug\net8.0\shpp_final.runtimeconfig.json
+C:\Users\gulden\RiderProjects\shpp_final\shpp_final\bin\Debug\net8.0\shpp_final.dll
+C:\Users\gulden\RiderProjects\shpp_final\shpp_final\bin\Debug\net8.0\shpp_final.pdb
+C:\Users\gulden\RiderProjects\shpp_final\shpp_final\obj\Debug\net8.0\shpp_final.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gulden\RiderProjects\shpp_final\shpp_final\obj\Debug\net8.0\shpp_final.AssemblyInfoInputs.cache
+C:\Users\gulden\RiderProjects\shpp_final\shpp_final\obj\Debug\net8.0\shpp_final.AssemblyInfo.cs
+C:\Users\gulden\RiderProjects\shpp_final\shpp_final\obj\Debug\net8.0\shpp_final.csproj.CoreCompileInputs.cache
+C:\Users\gulden\RiderProjects\shpp_final\shpp_final\obj\Debug\net8.0\shpp_final.sourcelink.json
+C:\Users\gulden\RiderProjects\shpp_final\shpp_final\obj\Debug\net8.0\shpp_final.dll
+C:\Users\gulden\RiderProjects\shpp_final\shpp_final\obj\Debug\net8.0\refint\shpp_final.dll
+C:\Users\gulden\RiderProjects\shpp_final\shpp_final\obj\Debug\net8.0\shpp_final.pdb
+C:\Users\gulden\RiderProjects\shpp_final\shpp_final\obj\Debug\net8.0\shpp_final.genruntimeconfig.cache
+C:\Users\gulden\RiderProjects\shpp_final\shpp_final\obj\Debug\net8.0\ref\shpp_final.dll
